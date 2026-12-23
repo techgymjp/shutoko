@@ -9,7 +9,7 @@ import { Effects } from './effects.js';
 import { Traffic } from './traffic.js';
 import { Sound } from './audio.js';
 import { Ads } from './ads.js';
-import { I18N } from './i18n.js';
+import { I18N, LANGS } from './i18n.js';
 const tr = I18N.t, nm = I18N.name;
 
 // ---------------- 定数 ----------------
@@ -456,7 +456,7 @@ function startRace() {
   $('grid-msg').innerHTML = tr('gridMsg', { n: playerSlot + 1 });
   $('grid-msg').classList.add('show');
   setTimeout(() => $('grid-msg').classList.remove('show'), 3500);
-  showTelop(nm(def.sections?.[0]?.main || def.title), tr('gridTelop', { n: playerSlot + 1 }), I18N.en ? '' : def.en);
+  showTelop(nm(def.sections?.[0]?.main || def.title), tr('gridTelop', { n: playerSlot + 1 }), I18N.ja ? def.en : '');
   $('hud-course').textContent = nm(def.title);
 }
 
@@ -1050,7 +1050,7 @@ function checkFinish() {
       if (r.player) {
         G.finishT = 0;
         Sound.fanfare();
-        showTelop('FINISH', tr('finish', { p: I18N.pos(r.rank), t: fmt(r.time) }), I18N.en ? '' : 'YOGA');
+        showTelop('FINISH', tr('finish', { p: I18N.pos(r.rank), t: fmt(r.time) }), I18N.ja ? 'YOGA' : '');
       }
     }
   }
@@ -1068,7 +1068,7 @@ function showResult() {
   let isBest = false;
   if (!best || P.time < best.time) { pr.best[G.def.id] = { time: P.time, pos: P.rank }; isBest = true; }
   $('res-pos').textContent = P.rank;
-  $('res-pos-u').textContent = I18N.en ? I18N.pos(P.rank).slice(String(P.rank).length) : '位';
+  $('res-pos-u').textContent = I18N.posUnit(P.rank);
   $('res-pos').className = P.rank <= 3 ? 'podium p' + P.rank : '';
   $('res-time').textContent = fmt(P.time) + (isBest ? tr('newBest') : '');
   $('res-stats').innerHTML = `
@@ -1278,7 +1278,7 @@ function updateHUD(dt) {
   if (si !== G.sectionIdx) {
     if (G.sectionIdx !== -1 || si > 0) {
       const sc = secs[si];
-      if (sc) showTelop(nm(sc.main), nm(sc.sub), I18N.en ? '' : sc.en);
+      if (sc) showTelop(nm(sc.main), nm(sc.sub), I18N.ja ? sc.en : '');
     }
     G.sectionIdx = si;
   }
@@ -1297,7 +1297,8 @@ function updateHUD(dt) {
   if (G.annT <= 0) {
     const el = $('announce');
     let a = G.annQ.shift();
-    while (a && a.L && P.s > a.s + 700) a = G.annQ.shift();
+    // 名前が空の名所 (日本語以外では寺・神社・霊園) は出さない
+    while (a && a.L && (P.s > a.s + 700 || !nm(a.L.spot))) a = G.annQ.shift();
     if (a) {
       let text = a.text;
       if (a.L) {
@@ -1434,9 +1435,13 @@ if (DEBUG) {
 }
 // web-only:end
 // 言語 (トップ画面の 日本語 / English)
-for (const b of document.querySelectorAll('[data-lang]')) b.addEventListener('click', () => I18N.set(b.dataset.lang));
+const langSel = $('lang-sel');
+for (const l of LANGS) langSel.add(new Option(I18N.labels[l], l));
+langSel.addEventListener('change', () => I18N.set(langSel.value));
 I18N.onChange(() => { if (screen) showScreen(screen); });
 I18N.apply();
 resize();
 showScreen('top');
 requestAnimationFrame(frame);
+// 言語のファイルを読み終わったら、画面の文を入れ直す
+I18N.ready.then(() => { I18N.apply(); if (screen) showScreen(screen); });

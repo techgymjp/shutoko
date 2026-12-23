@@ -276,12 +276,17 @@ body.app .overlay { padding-bottom: 64px; }
   .t-wrap { padding-top: 12px; }
 }
 /* 言語の切り替え (トップ画面) */
-#langs { display: flex; gap: 8px; justify-content: center; margin-top: 12px; }
-#langs button { padding: 6px 16px; border-radius: 18px; border: 1px solid rgba(255,255,255,0.3); background: rgba(14,20,30,0.85); color: #cfd8e3; font-weight: 700; font-size: 14px; }
-#langs button.sel { background: #fff; color: #10151c; border-color: #fff; }
+#langs { display: flex; justify-content: center; margin-top: 12px; }
+#langs label { display: inline-flex; align-items: center; gap: 6px; padding: 4px 6px 4px 12px; border-radius: 18px; border: 1px solid rgba(255,255,255,0.3); background: rgba(14,20,30,0.85); color: #cfd8e3; font-size: 14px; }
+#langs select { appearance: none; -webkit-appearance: none; background: transparent; border: 0; color: #fff; font: 700 14px var(--font); padding: 4px 22px 4px 4px; cursor: pointer; background-image: linear-gradient(45deg, transparent 50%, #cfd8e3 50%), linear-gradient(135deg, #cfd8e3 50%, transparent 50%); background-position: calc(100% - 12px) 55%, calc(100% - 7px) 55%; background-size: 5px 5px; background-repeat: no-repeat; }
+#langs select option { color: #10151c; background: #fff; }
 /* 英語は文字が長いので、テロップの字間をつめ、名所の案内は折り返す */
-html[lang="en"] .t-main { letter-spacing: 0.04em; font-size: clamp(26px, 4.6vw, 52px); }
-html[lang="en"] .t-sub { letter-spacing: 0.06em; }
+html:not([lang="ja"]) .t-main { letter-spacing: 0.04em; font-size: clamp(26px, 4.6vw, 52px); }
+html:not([lang="ja"]) .t-sub { letter-spacing: 0.06em; }
+/* タイ語・アラビア語は字の間を空けると読みにくい (アラビア語は字がつながらなくなる) */
+html[lang="th"] *, html[lang="ar"] * { letter-spacing: 0 !important; }
+/* 長い文の言語でもトップ画面に収まるように */
+html:not([lang="ja"]) .catch { font-size: clamp(14px, 2.3vw, 20px); }
 html[lang="en"] #announce { white-space: normal; width: max-content; max-width: min(640px, calc(100vw - 32px)); text-align: center; }
 /* Web 版だけ: アプリのダウンロード (アプリの中では出さない) */
 #stores { display: flex; gap: 10px; justify-content: center; margin-top: 14px; }

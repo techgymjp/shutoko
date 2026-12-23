@@ -1,6 +1,6 @@
 # Google Play ストア掲載情報（下書き）
 
-Play Console の「ストアの掲載情報」に貼り付けて使います。App Store 用は `ios/listing.md` にあります。既定の言語を日本語にし、「翻訳を管理」から英語（en-US）を追加してください。英語は `listing-en.txt` にも同じものがあります。
+Play Console の「ストアの掲載情報」に貼り付けて使います。15 言語のストア画像は `play/<locale>/`（スクリーンショット `screenshots/1.jpg`〜`6.jpg`、`feature-graphic.png`。作り方は `scripts/store-l10n/`）。App Store 用は `ios/listing.md` にあります。既定の言語を日本語にし、「翻訳を管理」から英語（en-US）を追加してください。英語は `listing-en.txt` にも同じものがあります。
 
 ## 画像（このフォルダ）
 
@@ -71,7 +71,7 @@ Play Console の「ストアの掲載情報」に貼り付けて使います。A
 ・鍵のかかったコースも、広告を見ればすぐに走れる
 
 ■ その他
-・日本語と英語に対応（トップ画面で切り替え）
+・15 言語に対応（日本語・英語・スペイン語・ポルトガル語・ドイツ語・フランス語・イタリア語・韓国語・繁体字中国語・インドネシア語・ロシア語・ベトナム語・トルコ語・タイ語・アラビア語。端末の言語で自動選択、トップ画面で切り替え）
 ・オフラインでも遊べる（広告・シェアは通信が必要）
 ・結果を友だちにシェア
 
@@ -129,7 +129,7 @@ You always start last of 12 cars. Overtake on elevated highways, draft through t
 ■ FEATURES
 • Plays offline (ads and sharing need a connection)
 • Share your results with friends
-• Play in English or Japanese
+• Available in 15 languages, picked from your device language
 
 Road data © OpenStreetMap contributors (ODbL) / Building data processed from Project PLATEAU (MLIT, Japan)
 This is a fan-made game and is not affiliated with Shutoko (Metropolitan Expressway Co., Ltd.).
@@ -157,13 +157,13 @@ This is a fan-made game and is not affiliated with Shutoko (Metropolitan Express
 ・東京23区の首都高 16 コースを、12台の最後尾から360km/hで駆け抜けるレース
 ・名所の案内、昼・夕暮れ・夜の3つの時間帯
 ・コースを完走すると次のコースの鍵が開く
-・日本語と英語に対応（トップ画面で切り替え）
+・15 言語に対応（日本語・英語・スペイン語・ポルトガル語・ドイツ語・フランス語・イタリア語・韓国語・繁体字中国語・インドネシア語・ロシア語・ベトナム語・トルコ語・タイ語・アラビア語。端末の言語で自動選択、トップ画面で切り替え）
 </ja-JP>
 <en-US>
 First release of Shutoko GP!
 • Race 16 courses on Tokyo's Shuto Expressway at 360 km/h, starting last of 12 cars
 • Landmark callouts, plus day, dusk and night
 • Finish a course to unlock the next one
-• Play in English or Japanese (switch on the top screen)
+• Available in 15 languages, picked from your device language (switch on the top screen)
 </en-US>
 ```
