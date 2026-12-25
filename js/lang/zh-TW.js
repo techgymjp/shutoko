@@ -102,7 +102,7 @@ export default {
     nOk: '跑得還不錯。下次試試換個時機出手。',
     engineer: '📻 首席工程師',
     machineIs: '（這台賽車是「{m}」）',
-    shareText: '我在 Shutoko GP「{c}」拿下{p}！時間 {t}（從第 12 格起跑超了 {o} 台車） #ShutokoGP',
+    shareText: '我在 Shutoko GP「{c}」拿下{p}！時間 {t}（從第 12 格起跑超了 {o} 台車） #ShutokoGP #techgym',
     atk: '⚡ {n} 逼近中  {m}m',
     behindAlert: '後車緊咬！',
     rFull: 'ERS 滿了。隨時可以出手',

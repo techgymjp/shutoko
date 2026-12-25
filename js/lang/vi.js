@@ -99,7 +99,7 @@ export default {
     nOk: 'Chạy không tệ. Lần sau hãy thử tấn công ở thời điểm khác.',
     engineer: '📻 Kỹ sư trưởng',
     machineIs: ' (chiếc xe này thuộc kiểu "{m}")',
-    shareText: 'Mình về {p} ở "{c}" trong Shutoko GP! Thời gian {t} (vượt {o} xe từ P12) #ShutokoGP',
+    shareText: 'Mình về {p} ở "{c}" trong Shutoko GP! Thời gian {t} (vượt {o} xe từ P12) #ShutokoGP #techgym',
     atk: '⚡ {n} đang áp sát  {m}m',
     behindAlert: 'Đối thủ ngay sau lưng!',
     rFull: 'ERS đã đầy. Sẵn sàng thì cứ tấn công',

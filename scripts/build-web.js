@@ -1,5 +1,5 @@
 // Web ファイルを www/ にコピーする
-//   npm run build     … Web 版 (Vercel)
+//   npm run build     … Web 版 (GitHub Pages。.github/workflows/pages.yml が公開する)
 //   npm run build:app … Android / iOS アプリに同梱する版 (APP_BUILD=1)。Web 版だけの部分を取り除く
 const fs = require('fs');
 const path = require('path');

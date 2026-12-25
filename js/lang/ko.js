@@ -102,7 +102,7 @@ export default {
     nOk: '나쁘지 않은 주행이었어. 다음엔 승부 타이밍을 바꿔 보자.',
     engineer: '📻 치프 엔지니어',
     machineIs: ' (이 머신은 「{m}」)',
-    shareText: 'Shutoko GP 「{c}」에서 {p}! 타임 {t} (12번 그리드에서 {o}대 추월) #ShutokoGP',
+    shareText: 'Shutoko GP 「{c}」에서 {p}! 타임 {t} (12번 그리드에서 {o}대 추월) #ShutokoGP #techgym',
     atk: '⚡ {n} 접근 중  {m}m',
     behindAlert: '뒤차가 바짝 붙었다!',
     rFull: 'ERS 완충이다. 언제든 가도 돼',

@@ -102,7 +102,7 @@ export default {
     nOk: 'Not a bad drive. Next time, try attacking at a different point.',
     engineer: '📻 Chief engineer',
     machineIs: ' (this machine is a "{m}")',
-    shareText: 'I finished {p} on "{c}" in Shutoko GP! Time {t} ({o} overtakes from P12) #ShutokoGP',
+    shareText: 'I finished {p} on "{c}" in Shutoko GP! Time {t} ({o} overtakes from P12) #ShutokoGP #techgym',
     atk: '⚡ {n} closing in  {m}m',
     behindAlert: 'They\'re right behind you!',
     rFull: 'ERS is full. Go whenever you\'re ready',

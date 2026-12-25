@@ -99,7 +99,7 @@ export default {
     nOk: 'Lumayan. Lain kali, coba menyerang di titik yang berbeda.',
     engineer: '📻 Kepala teknisi',
     machineIs: ' (mobil ini bertipe "{m}")',
-    shareText: 'Aku finis {p} di "{c}" dalam Shutoko GP! Waktu {t} ({o} salipan dari P12) #ShutokoGP',
+    shareText: 'Aku finis {p} di "{c}" dalam Shutoko GP! Waktu {t} ({o} salipan dari P12) #ShutokoGP #techgym',
     atk: '⚡ {n} mendekat  {m}m',
     behindAlert: 'Mereka tepat di belakangmu!',
     rFull: 'ERS penuh. Serang kapan pun kamu siap',

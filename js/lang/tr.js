@@ -102,7 +102,7 @@ export default {
     nOk: 'Fena bir sürüş değildi. Bir dahaki sefere başka bir noktada saldırmayı dene.',
     engineer: '📻 Baş mühendis',
     machineIs: ' (bu makine bir "{m}")',
-    shareText: 'Shutoko GP\'de "{c}" parkurunda {p} oldum! Süre {t} (12. sıradan {o} sollama) #ShutokoGP',
+    shareText: 'Shutoko GP\'de "{c}" parkurunda {p} oldum! Süre {t} (12. sıradan {o} sollama) #ShutokoGP #techgym',
     atk: '⚡ {n} yaklaşıyor  {m}m',
     behindAlert: 'Hemen arkanda!',
     rFull: 'ERS dolu. Ne zaman istersen git',

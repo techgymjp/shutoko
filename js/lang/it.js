@@ -99,7 +99,7 @@ export default {
     nOk: 'Niente male. La prossima volta prova ad attaccare in un altro punto.',
     engineer: '📻 Capo ingegnere',
     machineIs: ' (questa macchina è un "{m}")',
-    shareText: 'Sono arrivato {p} su "{c}" in Shutoko GP! Tempo {t} ({o} sorpassi partendo 12º) #ShutokoGP',
+    shareText: 'Sono arrivato {p} su "{c}" in Shutoko GP! Tempo {t} ({o} sorpassi partendo 12º) #ShutokoGP #techgym',
     atk: '⚡ {n} si avvicina  {m}m',
     behindAlert: 'Ce l’hai alle spalle!',
     rFull: 'ERS al massimo. Vai quando vuoi',

@@ -99,7 +99,7 @@ export default {
     nOk: 'Nada mal. La próxima, prueba a atacar en otro punto.',
     engineer: '📻 Ingeniero jefe',
     machineIs: ' (esta máquina es "{m}")',
-    shareText: '¡Terminé {p} en "{c}" en Shutoko GP! Tiempo {t} ({o} sobrepasos saliendo 12.º) #ShutokoGP',
+    shareText: '¡Terminé {p} en "{c}" en Shutoko GP! Tiempo {t} ({o} sobrepasos saliendo 12.º) #ShutokoGP #techgym',
     atk: '⚡ {n} se acerca  {m}m',
     behindAlert: '¡Lo tienes encima!',
     rFull: 'ERS al máximo. Ataca cuando quieras',

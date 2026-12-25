@@ -99,7 +99,7 @@ export default {
     nOk: 'ขับได้ไม่เลว คราวหน้าลองบุกในจังหวะอื่นดู',
     engineer: '📻 หัวหน้าวิศวกร',
     machineIs: ' (รถคันนี้เป็นสาย "{m}")',
-    shareText: 'ฉันจบ{p}ในสนาม "{c}" ของ Shutoko GP! เวลา {t} (แซง {o} คันจากอันดับ 12) #ShutokoGP',
+    shareText: 'ฉันจบ{p}ในสนาม "{c}" ของ Shutoko GP! เวลา {t} (แซง {o} คันจากอันดับ 12) #ShutokoGP #techgym',
     atk: '⚡ {n} กำลังไล่มา  {m} m',
     behindAlert: 'จี้ท้ายคุณมาแล้ว!',
     rFull: 'ERS เต็มแล้ว ไปได้ทุกเมื่อ',

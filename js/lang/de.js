@@ -102,7 +102,7 @@ export default {
     nOk: 'Keine schlechte Fahrt. Versuch nächstes Mal, an einer anderen Stelle anzugreifen.',
     engineer: '📻 Chefingenieur',
     machineIs: ' (diese Maschine ist ein „{m}“)',
-    shareText: 'Bei Shutoko GP auf „{c}“ als {p} ins Ziel! Zeit {t} ({o} Überholmanöver von Platz 12) #ShutokoGP',
+    shareText: 'Bei Shutoko GP auf „{c}“ als {p} ins Ziel! Zeit {t} ({o} Überholmanöver von Platz 12) #ShutokoGP #techgym',
     atk: '⚡ {n} kommt näher  {m}m',
     behindAlert: 'Er sitzt dir im Nacken!',
     rFull: 'ERS ist voll. Los, wann immer du willst',

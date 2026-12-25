@@ -56,7 +56,7 @@ const store = {
   set(k, v) { try { localStorage.setItem('shutoko.' + k, JSON.stringify(v)); } catch { /* 保存できなくても遊べる */ } },
 };
 const esc = (t) => String(t).replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch]);
-const SHARE_URL = 'https://techgym.jp/column/claude-code-game-shutoko/';
+const SHARE_URL = 'https://techgymjp.github.io/shutoko/'; // Web 版 (GitHub Pages)
 // Android アプリ (Capacitor) で動いているか。Web 版では Capacitor がないので何もしない
 const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
 const plugin = (name) => (NATIVE && window.Capacitor.Plugins ? window.Capacitor.Plugins[name] : null);
