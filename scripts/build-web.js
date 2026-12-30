@@ -12,6 +12,8 @@ for (const item of ['index.html', 'css', 'js', 'vendor', 'LICENSE']) {
   const src = path.join(root, item);
   if (fs.existsSync(src)) fs.cpSync(src, path.join(out, item), { recursive: true });
 }
+// Web 版だけ: シェアしたときのカードの画像 (index.html の og:image)
+if (!process.env.APP_BUILD) fs.copyFileSync(path.join(root, 'ogp.jpg'), path.join(out, 'ogp.jpg'));
 // アプリ版: Web 版だけの部分 (Google Play へのリンク、テスト用の ?debug フック) を取り除く。
 // HTML は <!-- web-only --> … <!-- /web-only -->、JS は // web-only:start … // web-only:end で囲む。
 // アプリの中に「他のストアへのリンク」や「隠れた機能」があると、App Store の審査 (Guideline 5.6) で問題になるため
